@@ -23,3 +23,5 @@ No AI will have been used in the programming of this mod.
 
 # License
 License is GPL v3; see [LICENSE](LICENSE) for details.
+
+Mod uses the Fabric Template mod generator, which is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. 
